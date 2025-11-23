@@ -1,0 +1,1 @@
+{"detail":"Given groups=1, weight of size [128, 256, 1, 1], expected input[4, 384, 8, 8] to have 256 channels, but got 384 channels instead"}
